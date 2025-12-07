@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box; /* Incluye borde y padding en el ancho total */
+  margin: 0;
+  padding: 0;
+}
+
+.boton {
+  padding: 50px 100px;
+  background-color: grey;
+  display: inline-block;
+}
+
+.boton_asimetrico {
+  padding: 20px 40px;
+  background-color: lightgrey;
+  display: inline-block;
+}
+
+.card {
+  width: 300px;
+  border: 1px solid #ccc;
+  padding: 16px;
+  background-color: white;
+  display: inline-block;
+}
+
+.card_item {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.caja_centrada {
+  width: 200px;
+  height: 100px;
+  margin: 0 auto;
+  border: 1px solid black;
+  text-align: center;
+  line-height: 100px;
+}

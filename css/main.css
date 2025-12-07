@@ -1,0 +1,38 @@
+body {
+  border: 2px solid black;
+}
+
+.main_title {
+  text-align: center;
+}
+
+.data_personal h2,
+.experiencia_profesional h2,
+.educacion h2,
+.educacion_complementaria h2 {
+  border-bottom: 3px solid black;
+}
+
+.data_personal img {
+  float: right;
+  width: 130px;
+  margin-right: 100px;
+}
+
+.edu_item h3,
+.edu_item h4 {
+  margin: 0;
+}
+
+.edu_item p {
+  margin: 0 0 10px 0;
+}
+
+.edu_comp_item h3,
+.edu_comp_item h4 {
+  margin: 0;
+}
+
+.edu_comp_item p {
+  margin: 0 0 10px 0;
+}

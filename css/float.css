@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.contenedor {
+  width: 1260px;
+  margin: 0 auto;
+}
+
+.caja {
+  margin: 5px;
+  border: 2px solid black;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.columna {
+  width: 400px;
+  float: left;
+}
+
+/* Columna 1 */
+
+#caja1 {
+  height: 80px;
+  background-color: lightcyan;
+}
+
+#caja2 {
+  height: 180px;
+  background-color: lightsalmon;
+}
+
+#caja3 {
+  height: 80px;
+  background-color: lightseagreen;
+}
+
+#caja4 {
+  height: 230px;
+  background-color: lightyellow;
+}
+
+/* Columna 2 */
+
+#caja5 {
+  height: 350px;
+  background-color: lightslategrey;
+}
+
+#caja6 {
+  height: 110px;
+  background-color: greenyellow;
+}
+
+#caja7 {
+  height: 115px;
+  background-color: lightskyblue;
+}
+
+/* Columna 3 */
+
+#caja8 {
+  height: 290px;
+  background-color: lime;
+}
+
+#caja9 {
+  height: 140px;
+  background-color: magenta;
+}
+
+#caja10 {
+  height: 145px;
+  background-color: hotpink;
+}
